@@ -1,0 +1,289 @@
+{
+  "test_queries": 10,
+  "top_k": 10,
+  "average_precision": 0.7166666666666666,
+  "top3_hit_rate": 0.5,
+  "average_similarity": 0.9592139999999999,
+  "detailed_results": [
+    {
+      "query": "love thy neighbor",
+      "description": "should find the golden rule passages",
+      "expected_books": [
+        "Matthew",
+        "Mark",
+        "Luke",
+        "Leviticus"
+      ],
+      "found_books": [
+        "Acts",
+        "Matthew",
+        "Psalm",
+        "Psalm",
+        "Psalm"
+      ],
+      "hits": 1,
+      "total_expected": 4,
+      "precision": 0.25,
+      "top3_hit": true,
+      "avg_similarity": 0.91995,
+      "top_result": {
+        "reference": "Acts 2:35",
+        "book": "Acts",
+        "chapter": 2,
+        "verse": 35,
+        "text": "Until I make thy foes thy footstool.",
+        "similarity": 0.9335
+      }
+    },
+    {
+      "query": "faith without works is dead",
+      "description": "specific theological concept",
+      "expected_books": [
+        "James"
+      ],
+      "found_books": [
+        "1 Corinthians",
+        "James",
+        "Proverbs",
+        "Proverbs",
+        "Proverbs"
+      ],
+      "hits": 1,
+      "total_expected": 1,
+      "precision": 1.0,
+      "top3_hit": true,
+      "avg_similarity": 0.9383799999999999,
+      "top_result": {
+        "reference": "1 Corinthians 3:11",
+        "book": "1 Corinthians",
+        "chapter": 3,
+        "verse": 11,
+        "text": "For other foundation can no man lay than that is laid, which is Jesus Christ.",
+        "similarity": 0.9431
+      }
+    },
+    {
+      "query": "the lord is my shepherd",
+      "description": "famous psalm opening",
+      "expected_books": [
+        "Psalm"
+      ],
+      "found_books": [
+        "Psalm",
+        "Psalm",
+        "Isaiah",
+        "John",
+        "Psalm"
+      ],
+      "hits": 1,
+      "total_expected": 1,
+      "precision": 1.0,
+      "top3_hit": true,
+      "avg_similarity": 0.98034,
+      "top_result": {
+        "reference": "Psalm 94:22",
+        "book": "Psalm",
+        "chapter": 94,
+        "verse": 22,
+        "text": "But the LORD is my defence; and my God [is] the rock of my refuge.",
+        "similarity": 0.9877
+      }
+    },
+    {
+      "query": "in the beginning god created",
+      "description": "creation account",
+      "expected_books": [
+        "Genesis"
+      ],
+      "found_books": [
+        "1 Corinthians",
+        "1 Timothy",
+        "Romans",
+        "Genesis",
+        "2 Corinthians"
+      ],
+      "hits": 1,
+      "total_expected": 1,
+      "precision": 1.0,
+      "top3_hit": false,
+      "avg_similarity": 0.97956,
+      "top_result": {
+        "reference": "1 Corinthians 2:7",
+        "book": "1 Corinthians",
+        "chapter": 2,
+        "verse": 7,
+        "text": "But we speak the wisdom of God in a mystery, [even] the hidden [wisdom], which God ordained before the world unto our glory:",
+        "similarity": 0.9829
+      }
+    },
+    {
+      "query": "fear not for i am with you",
+      "description": "comfort and reassurance",
+      "expected_books": [
+        "Isaiah"
+      ],
+      "found_books": [
+        "Micah",
+        "Numbers",
+        "1 Corinthians",
+        "Isaiah",
+        "Job"
+      ],
+      "hits": 1,
+      "total_expected": 1,
+      "precision": 1.0,
+      "top3_hit": false,
+      "avg_similarity": 0.9664999999999999,
+      "top_result": {
+        "reference": "Micah 2:10",
+        "book": "Micah",
+        "chapter": 2,
+        "verse": 10,
+        "text": "Arise ye, and depart; for this [is] not [your] rest: because it is polluted, it shall destroy [you], even with a sore destruction.",
+        "similarity": 0.9688
+      }
+    },
+    {
+      "query": "resurrection and eternal life",
+      "description": "resurrection theology",
+      "expected_books": [
+        "John",
+        "1 Corinthians",
+        "Romans"
+      ],
+      "found_books": [
+        "Titus",
+        "1 Timothy",
+        "1 John",
+        "Philippians",
+        "Acts"
+      ],
+      "hits": 1,
+      "total_expected": 3,
+      "precision": 0.3333333333333333,
+      "top3_hit": false,
+      "avg_similarity": 0.9724600000000001,
+      "top_result": {
+        "reference": "Titus 3:3",
+        "book": "Titus",
+        "chapter": 3,
+        "verse": 3,
+        "text": "For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, [and] hating one another.",
+        "similarity": 0.9739
+      }
+    },
+    {
+      "query": "blessed are the peacemakers",
+      "description": "beatitudes passage",
+      "expected_books": [
+        "Matthew"
+      ],
+      "found_books": [
+        "Proverbs",
+        "Matthew",
+        "Proverbs",
+        "Proverbs",
+        "Matthew"
+      ],
+      "hits": 1,
+      "total_expected": 1,
+      "precision": 1.0,
+      "top3_hit": true,
+      "avg_similarity": 0.9558899999999999,
+      "top_result": {
+        "reference": "Proverbs 27:6",
+        "book": "Proverbs",
+        "chapter": 27,
+        "verse": 6,
+        "text": "Faithful [are] the wounds of a friend; but the kisses of an enemy [are] deceitful.",
+        "similarity": 0.9595
+      }
+    },
+    {
+      "query": "forgiveness and mercy",
+      "description": "forgiveness teachings",
+      "expected_books": [
+        "Matthew",
+        "Luke",
+        "Ephesians",
+        "Colossians"
+      ],
+      "found_books": [
+        "Job",
+        "Psalm",
+        "Nehemiah",
+        "Psalm",
+        "Psalm"
+      ],
+      "hits": 1,
+      "total_expected": 4,
+      "precision": 0.25,
+      "top3_hit": false,
+      "avg_similarity": 0.9660399999999999,
+      "top_result": {
+        "reference": "Job 42:6",
+        "book": "Job",
+        "chapter": 42,
+        "verse": 6,
+        "text": "Wherefore I abhor [myself], and repent in dust and ashes.",
+        "similarity": 0.9708
+      }
+    },
+    {
+      "query": "wisdom and understanding",
+      "description": "wisdom literature",
+      "expected_books": [
+        "Proverbs",
+        "James",
+        "1 Kings"
+      ],
+      "found_books": [
+        "Proverbs",
+        "Proverbs",
+        "Proverbs",
+        "Ecclesiastes",
+        "Ecclesiastes"
+      ],
+      "hits": 1,
+      "total_expected": 3,
+      "precision": 0.3333333333333333,
+      "top3_hit": true,
+      "avg_similarity": 0.9579599999999999,
+      "top_result": {
+        "reference": "Proverbs 18:2",
+        "book": "Proverbs",
+        "chapter": 18,
+        "verse": 2,
+        "text": "A fool hath no delight in understanding, but that his heart may discover itself.",
+        "similarity": 0.9643
+      }
+    },
+    {
+      "query": "faith hope and love",
+      "description": "theological virtues",
+      "expected_books": [
+        "1 Corinthians"
+      ],
+      "found_books": [
+        "1 John",
+        "Galatians",
+        "1 Timothy",
+        "2 Corinthians",
+        "Hebrews"
+      ],
+      "hits": 1,
+      "total_expected": 1,
+      "precision": 1.0,
+      "top3_hit": false,
+      "avg_similarity": 0.9550599999999999,
+      "top_result": {
+        "reference": "1 John 3:20",
+        "book": "1 John",
+        "chapter": 3,
+        "verse": 20,
+        "text": "For if our heart condemn us, God is greater than our heart, and knoweth all things.",
+        "similarity": 0.9629
+      }
+    }
+  ]
+}
